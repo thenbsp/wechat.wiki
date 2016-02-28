@@ -30,44 +30,4 @@ $accessToken->setCache($cacheDriver);
 var_dump($accessToken->getTokenString());
 ```
 
-doctrine 包含 文件缓存、APC 缓存、Memcached 缓存、Redis 缓存，开发者可以使用任意一种：
-
-APC 缓存：
-
-```php
-use Doctrine\Common\Cache\ApcCache;
-
-$cacheDriver = new ApcCache();
-```
-
-Memcache 缓存：
-
-```php
-use Doctrine\Common\Cache\MemcacheCache;
-
-$memcache = new Memcache();
-$memcache->connect('127.0.0.1', 11211);
-
-$cacheDriver = new MemcacheCache();
-$cacheDriver->setMemcache($memcache);
-```
-
-Memcached 缓存：
-
-```php
-use Doctrine\Common\Cache\MemcachedCache;
-
-$memcached = new Memcached();
-$memcached->addServer('127.0.0.1', 11211);
-
-$cacheDriver = new MemcachedCache();
-$cacheDriver->setMemcached($memcached);
-```
-
-Xcache 缓存：
-
-```php
-use Doctrine\Common\Cache\XcacheCache;
-
-$cacheDriver = new XcacheCache();
-```
+doctrine 包含 文件缓存、APC 缓存、Memcache 缓存，Memcached 缓存、Xcache 缓存，Redis 缓存，开发者可以使用任意一种，关于缓存详情请要看 doctrine 相关文档。
