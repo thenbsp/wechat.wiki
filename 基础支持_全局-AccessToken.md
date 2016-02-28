@@ -10,8 +10,6 @@ use Thenbsp\Wechat\Wechat\AccessToken;
 $accessToken = new AccessToken('appid', 'appsecret');
 
 var_dump($accessToken->getTokenString());
-
-?>
 ```
 
 ### 缓存 AccessToken
