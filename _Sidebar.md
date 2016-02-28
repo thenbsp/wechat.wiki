@@ -1,5 +1,5 @@
 - 基础支持
-    - 全局 AccessToken
+    - [全局 AccessToken](全局 AccessToken)
     - 生成 Jsapi 配置
     - 生成带参数的二维码
     - 获取微信服务器 IP
