@@ -2,19 +2,21 @@
 
 开发包使用 ``dcotrine/cache`` 缓存组件，该组件包含多种缓存驱动，开发者可以自由选择，详情请参考官方文档：
 
-### Filesystem：
+http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html
+
+Filesystem：
 
 ```php
 $cacheDriver = new \Doctrine\Common\Cache\FilesystemCache('./cacheDir');
 ```
 
-### APC
+APC
 
 ```php
 $cacheDriver = new \Doctrine\Common\Cache\ApcCache();
 ```
 
-### Memcache
+Memcache
 
 ```php
 $memcache = new Memcache();
@@ -24,7 +26,7 @@ $cacheDriver = new \Doctrine\Common\Cache\MemcacheCache();
 $cacheDriver->setMemcache($memcache);
 ```
 
-### Mamcached
+Mamcached
 
 ```php
 $memcached = new Memcached();
@@ -34,13 +36,13 @@ $cacheDriver = new \Doctrine\Common\Cache\MemcachedCache();
 $cacheDriver->setMemcached($memcached);
 ```
 
-### Xcache
+Xcache
 
 ```php
 $cacheDriver = new \Doctrine\Common\Cache\XcacheCache();
 ```
 
-### Redis
+Redis
 
 ```php
 $redis = new Redis();
