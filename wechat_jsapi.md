@@ -31,7 +31,7 @@ $jsapi->addApi(array('onMenuShareTimeline', 'onMenuShareAppMessage'));
 $jsapi->enableDebug();
 ```
 
-### 生成配置
+### 生成配置文件
 
 ``Jsapi::getConfig()`` 方法默认返回 ``JSON`` 字符串，可以直接传递给前端：
 
