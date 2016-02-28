@@ -12,7 +12,7 @@ var_dump($accessToken->getTokenString());
 
 ### 缓存 AccessToken
 
-``AccessToken`` 的有效期目前为 7200 秒，重复获取将导致上次获取的 ``AccessToken`` 失效，因此我们使用[数据缓存](wechat_cache)来缓存 ``AccessToken``：
+``AccessToken`` 的有效期目前为 7200 秒，重复获取将导致上次获取的 ``AccessToken`` 失效，因此我们使用 [数据缓存](wechat_cache) 来缓存 ``AccessToken``：
 
 ```php
 use Thenbsp\Wechat\Wechat\AccessToken;
