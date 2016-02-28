@@ -30,6 +30,11 @@ $accessToken->setCache($cacheDriver);
 var_dump($accessToken->getTokenString());
 ```
 
-``doctrine`` 包含 ``文件缓存``、``APC 缓存``、``Memcache 缓存``，``Memcached 缓存``、``Xcache 缓存``，``Redis 缓存``，开发者可以使用任意一种，关于缓存详情请要看 ``doctrine`` 相关文档。
+``doctrine`` 包含多种缓存驱动，开发者可以自由选择：
 
-http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html
+- [文件缓存](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html)
+- [APC](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html#apc)
+- [Memcache](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html#memcache)
+- [Memcached](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html#memcached)
+- [Xcache](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html#xcache)
+- [redis](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html#redis)
