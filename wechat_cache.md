@@ -4,7 +4,7 @@
 
 http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html
 
-Filesystem：
+Filesystem
 
 ```php
 $cacheDriver = new \Doctrine\Common\Cache\FilesystemCache('./cacheDir');
