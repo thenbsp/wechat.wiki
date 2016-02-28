@@ -1,4 +1,5 @@
 - 基础支持
+    - [数据缓存] (wechat_cache)
     - [全局 AccessToken](wechat_access_token)
     - [生成 Jsapi 配置](wechat_jsapi)
     - [生成带参数的二维码](wechat_qrcode)
