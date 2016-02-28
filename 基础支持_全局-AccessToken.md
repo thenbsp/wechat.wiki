@@ -3,8 +3,6 @@
 ``AccessToken`` 是公众号的全局唯一接口调用凭据，通过公众号 ``appid`` 和 ``appsecret`` 获取，下面代码中，``AccessToken::getTokenString()`` 方法将返回 ``AccessToken`` 字符串。
 
 ```php
-<?php
-
 use Thenbsp\Wechat\Wechat\AccessToken;
 
 $accessToken = new AccessToken('appid', 'appsecret');
@@ -17,8 +15,6 @@ var_dump($accessToken->getTokenString());
 ``AccessToken`` 的有效期目前为 7200 秒，重复获取将导致上次获取的 ``AccessToken`` 失效，因此我们需要将它缓存到本地，在下面演示中，我们使用了 ``doctrine`` 的文件缓存：
 
 ```php
-<?php
-
 use Thenbsp\Wechat\Wechat\AccessToken;
 use Doctrine\Common\Cache\FilesystemCache;
 
