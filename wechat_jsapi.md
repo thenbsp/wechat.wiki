@@ -33,13 +33,13 @@ $jsapi->enableDebug();
 
 ### 生成配置
 
-返回 json：
+``Jsapi::getConfig()`` 方法默认返回 ``JSON`` 字符串，可以直接传递给前端：
 
 ```php
 $json = $jsapi->getConfig();
 ```
 
-返回 array：
+如果需要返回 ``array``，可将第二个参数设为 ``true``：
 
 ```php
 $array = $jsapi->getConfig(true);
@@ -47,9 +47,13 @@ $array = $jsapi->getConfig(true);
 
 ### 将配置注入到 Jssdk
 
+前端 ``wx.config()`` 中可以直接输出 ``$jsapi`` 对象：
+
 ```html
 <script src="http://res.wx.qq.com/open/js/jweixin-1.0.0.js"></script>
 <script>
 wx.config(<?php echo $jsapi; ?>);
 </script>
 ```
+
+> 如果弹出 {"errMsg": "config:ok"} 说明配置成功！
