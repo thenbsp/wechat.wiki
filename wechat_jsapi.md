@@ -1,4 +1,4 @@
-### 生成 Jsapi 配置文件
+### 生成 Jsapi 配置
 
 ```php
 use Thenbsp\Wechat\Wechat\Jsapi;
