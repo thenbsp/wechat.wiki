@@ -17,6 +17,8 @@ var_dump($accessToken->getTokenString());
 ``AccessToken`` 的有效期目前为 7200 秒，重复获取将导致上次获取的 ``AccessToken`` 失效，因此我们需要将它缓存到本地，在下面演示中，我们使用了 ``doctrine`` 的文件缓存：
 
 ```php
+<?php
+
 use Thenbsp\Wechat\Wechat\AccessToken;
 use Doctrine\Common\Cache\FilesystemCache;
 
