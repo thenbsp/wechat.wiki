@@ -8,3 +8,25 @@ use Thenbsp\Wechat\Wechat\Jsapi;
 $jsapi = new Jsapi($accessToken);
 $jsapi->setCache($cache);
 ```
+
+### 注入接口权限
+
+```php
+
+$jsapi
+    ->addApi('onMenuShareTimeline')
+    ->addApi('onMenuShareAppMessage');
+
+```
+
+也可以使用数组：
+
+```php
+$jsapi->addApi(array('onMenuShareTimeline', 'onMenuShareAppMessage'));
+```
+
+### 开启调用模式
+
+```php
+$jsapi->enableDebug();
+```
