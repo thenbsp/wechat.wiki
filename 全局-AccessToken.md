@@ -7,14 +7,11 @@ use Thenbsp\Wechat\Wechat\AccessToken;
 
 $accessToken = new AccessToken('appid', 'appsecret');
 
-var_dump($accessToken->getTokenResponse());
+var_dump($accessToken->getTokenString());
 ```
 
 以上结果将返回：
 
 ```php
-{
-    "access_token": "GNM_OG2AIm9CyaYQIAe5EhJNek0BV_50raQLXx0KdxbRtZd2AyQ200XlTENW85LxZrvF1ct0ydO_e3oN7swpgZD9HvV7Uom3uYQBwC1nYM7pT6PUC_mgIWVkFeuVzex2KWRhAJADAd",
-    "expires_in": 7200
-}
+GNM_OG2AIm9CyaYQIAe5EhJNek0BV_50raQLXx0KdxbRtZd2AyQ200XlTENW85LxZrvF1ct0ydO_e3oN7swpgZD9HvV7Uom3uYQBwC1nYM7pT6PUC_mgIWVkFeuVzex2KWRhAJADAd
 ```
