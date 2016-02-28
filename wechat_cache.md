@@ -1,6 +1,6 @@
 ### 数据缓存
 
-开发包使用 ``dcotrine/cache`` 缓存组件，该组件包含多种缓存驱动，开发者可以自由选择，详情请参考官方文档：
+开发包使用 ``dcotrine/cache`` 作为缓存组件，该组件包含多种缓存驱动，开发者可以自由选择，详情请参考官方文档：
 
 http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html
 
