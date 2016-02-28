@@ -34,3 +34,5 @@ var_dump($accessToken->getTokenString());
 - [Memcached](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html#memcached)
 - [Xcache](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html#xcache)
 - [redis](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/caching.html#redis)
+
+> 注意：如果一个公众帐号在多个应用中使用，各自应用中都直接调用 API 将导致先获取的 AccessToken 失效，因此强列建议在多个应用场景下，部署一套中控服务器来管理 AccessToken。
