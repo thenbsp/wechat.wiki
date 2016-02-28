@@ -28,7 +28,7 @@ echo sprintf('<img src="%s" />', $qrcode->getTemporary(1113, 3600));
 echo sprintf('<img src="%s" />', $qrcode->getForever(1113));
 ```
 
-下可以传入字符串参数：
+也可以传入字符串参数：
 
 ```php
 echo sprintf('<img src="%s" />', $qrcode->getForever('hello'));
