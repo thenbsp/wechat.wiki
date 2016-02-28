@@ -4,6 +4,11 @@
 use Thenbsp\Wechat\Wechat\Jsapi;
 
 $jsapi = new Jsapi($accessToken);
+```
+
+### 缓存 Jsapi 票据
+
+```php
 $jsapi->setCache($cacheDirver);
 ```
 
