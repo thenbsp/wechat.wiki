@@ -9,3 +9,19 @@ $accessToken = new AccessToken('appid', 'appsecret');
 
 var_dump($accessToken->getTokenString());
 ```
+
+### 缓存 AccessToken
+
+AccessToken 的有效期目前为 2 个小时，重复获取将导致上次获取的 AccessToken 失效，因此我们需要将它缓存到本地：
+
+```php
+use Thenbsp\Wechat\Wechat\AccessToken;
+use Doctrine\Common\Cache\FilesystemCache;
+
+$cache = new FilesystemCache('./cacheDir');
+
+$accessToken = new AccessToken('appid', 'appsecret');
+$accessToken->setCache($cache);
+
+var_dump($accessToken->getTokenString());
+```
