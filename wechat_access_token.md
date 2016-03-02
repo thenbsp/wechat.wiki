@@ -20,4 +20,12 @@ var_dump($accessToken->getTokenResponse());
 
 ``AccessToken`` 的有效期目前为 7200 秒，重复获取将导致上次获取的 ``AccessToken`` 失效，因此我们使用数据缓存来缓存 ``AccessToken``：
 
+```php
+use Thenbsp\Wechat\Wechat\AccessToken;
+
+$accessToken = new AccessToken('appid', 'appsecret');
+$accessToken->setCache($cacheDriver);
+
+var_dump($accessToken->getTokenString());
+```
 > 如果一个公众帐号在多个应用中使用，各自应用中都直接调用 API 将导致先获取的 ``AccessToken`` 失效（即使使用缓存也会失效），因此强列建议如果有多个应用使用同一个公众号，请部署一套中控服务器来管理 ``AccessToken``。
