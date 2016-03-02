@@ -10,12 +10,6 @@ $accessToken = new AccessToken('appid', 'appsecret');
 var_dump($accessToken->getTokenString());
 ```
 
-### 获取原始响应
-
-```php
-var_dump($accessToken->getTokenResponse());
-```
-
 ### 缓存 AccessToken
 
 ``AccessToken`` 的有效期目前为 7200 秒，重复获取将导致上次获取的 ``AccessToken`` 失效，因此我们使用数据缓存来缓存 ``AccessToken``：
