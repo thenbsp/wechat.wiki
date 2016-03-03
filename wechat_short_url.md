@@ -9,3 +9,15 @@ $shortUrl = new ShortUrl($accessToken);
 
 var_dump($shortUrl->getShortUrl('http://mp.weixin.qq.com/wiki/'));
 ```
+
+使用缓存来确保同一个 URL 不会每次都请求接口，以提高应用性能。
+
+```php
+use Thenbsp\Wechat\Wechat\ShortUrl;
+
+$shortUrl = new ShortUrl($accessToken);
+$shortUrl->setCache($cacheDriver);
+
+var_dump($shortUrl->getShortUrl('http://mp.weixin.qq.com/wiki/'));
+```
+
