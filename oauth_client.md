@@ -26,3 +26,8 @@ if( isset($_SESSION['access_token']) ) {
 
 > 微信网页授权需要在公众号后台设置回调域名。
 
+### 获取用户信息
+
+```php
+$userinfo = $client->getUserinfo($_SESSION['access_token']);
+```
