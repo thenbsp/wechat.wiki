@@ -1,4 +1,4 @@
-### 
+### 共享收货地址组件
 
 ```php
 use Thenbsp\Wechat\OAuth\Client;
