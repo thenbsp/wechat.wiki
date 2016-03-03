@@ -22,12 +22,17 @@ if( !isset($_GET['code']) ) {
 }
 
 $accessToken = $client->getAccessToken($_GET['code']);
-$userinfo    = $client->getUserinfo($accessToken);
 
 var_dump($accessToken->toArray());
-var_dump($userinfo->toArray());
 ```
 
+### 获取用户信息
+
+```php
+$userinfo = $client->getUserinfo($accessToken);
+
+var_dump($userinfo->toArray());
+```
 ### 指定 scope
 
 ```php
