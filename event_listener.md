@@ -30,7 +30,7 @@ $listener = new EventListener();
 $listener->addListener('Thenbsp\\Wechat\\Event\\Event\\Text', callable $callable);
 ```
 
-或者：
+或者使用短语法：
 
 ```php
 use Thenbsp\Wechat\Event\Event\Text;
