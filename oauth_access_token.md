@@ -14,14 +14,17 @@ if( !isset($_GET['code']) ) {
 $accessToken = $client->getAccessToken($_GET['code']);
 ```
 
-### 刷新 AccessToken
-
-```php
-$accessToken->refresh();
-```
-
 ### 检测 AccessToken 是否有效
 
 ```php
 var_dump($accessToken->isValid());
+```
+### 刷新 AccessToken
+
+```php
+if( !$accessToken->isValid() ) {
+    $accessToken->refresh();
+}
+
+var_dump($accessToken->toArray());
 ```
