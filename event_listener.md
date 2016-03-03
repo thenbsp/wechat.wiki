@@ -41,6 +41,10 @@ $listener->addListener(Text::class, callable $callable);
 也可以链式调用：
 
 ```php
+use Thenbsp\Wechat\Event\Event\Text;
+use Thenbsp\Wechat\Event\Event\Image;
+use Thenbsp\Wechat\Event\Event\Voice;
+
 $listener
     ->addListener(Text::class, callable $callable)
     ->addListener(Image::class, callable $callable)
