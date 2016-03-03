@@ -60,8 +60,8 @@ var WXPayment = function() {
 HTML
 
 ```html
-<button type="button" onclick="WXPayment()" style="font-size:16px;height:38px;">
-支付 ￥<?php echo ($unifiedorder['total_fee'] / 100); ?> 元</button>
+<button type="button" onclick="WXPayment()">
+支付 ￥<?php echo ($unifiedorder['total_fee']/100); ?> 元</button>
 ```
 
 ### WeixinJSBridge invoke 方式
@@ -118,6 +118,6 @@ var WXPayment = function() {
 HTML
 
 ```html
-<button type="button" onclick="WXPayment()" style="font-size:16px;height:38px;">
-支付 ￥<?php echo ($unifiedorder['total_fee'] / 100); ?> 元</button>
+<button type="button" onclick="WXPayment()">
+支付 ￥<?php echo ($unifiedorder['total_fee']/100); ?> 元</button>
 ```
