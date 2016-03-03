@@ -10,7 +10,7 @@ $serverIp = new ServerIp($accessToken);
 var_dump($serverIp->getIps());
 ```
 
-因为微信服务器 IP 大多数情况下不会发生改变，因此建议使用缓存来提高性能。
+因为微信服务器 IP 大多数情况下不会发生改变，因此建议使用缓存来避免每次都请求接口从而提升性能。
 
 ```php
 use Thenbsp\Wechat\Wechat\ServerIp;
