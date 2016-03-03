@@ -36,3 +36,11 @@ $userinfo = $client->getUserinfo($accessToken);
 var_dump($userinfo['nickname']);
 var_dump($userinfo->toArray());
 ```
+
+### 过滤微信昵称中的表情（不过滤 HTML 符号）
+
+```php
+use Thenbsp\Wechat\Bridge\Util;
+
+var_dump(Util::filterNickname($userinfo['nickname']));
+```
