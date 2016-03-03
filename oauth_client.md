@@ -17,19 +17,22 @@ $client = new Client('appid', 'appsecret');
 $client->setScope('snsapi_userinfo');
 $client->setRedirectUri('http://example.com/callback.php');
 
-if( isset($_SESSION['access_token']) ) {
-    if( !isset($_GET['code']) ) {
-        header('Location: '.$client->getAuthorizeUrl());
-    } else {
-        $_SESSION['access_token'] = $client->getAccessToken($_GET['code']);
-    }
+if( !isset($_GET['code']) ) {
+    header('Location: '.$client->getAuthorizeUrl());
 }
+
+$accessToken = $client->getAccessToken($_GET['code']);
 ```
 
 > 微信网页授权需要在公众号后台设置回调域名。
 
 ### 获取用户信息
 
+注意，这里是用户授权后所获取的 ``AccessToken``，不是全局 ``AccessToken``。
+
 ```php
-$userinfo = $client->getUserinfo($_SESSION['access_token']);
+$userinfo = $client->getUserinfo($accessToken);
+
+var_dump($userinfo['nickname']);
+var_dump($userinfo->toArray());
 ```
