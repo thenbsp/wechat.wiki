@@ -3,9 +3,10 @@
 ```php
 use Thenbsp\Wechat\Message\Template\Template;
 
+// 定义一个模板
 $template = new Template('zJ_a1LjbkZrHc9YaWeV7tmuUtI7LvlNvRPFdcmsprr4');
 
-// 模板参数，第一个模板 ID 都对应一组参数
+// 模板参数，每一个模板 ID 都对应一组参数
 $template
     ->add('result',         '恭喜您，中奖啦！')
     ->add('totalWinMoney',  '中奖 5,000,000.00 元')
