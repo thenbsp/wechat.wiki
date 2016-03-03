@@ -28,3 +28,11 @@ if( !$accessToken->isValid() ) {
 
 var_dump($accessToken->toArray());
 ```
+
+### 获取用户信息
+
+```php
+$userinfo = $accessToken->getUser();
+
+var_dump($userinfo->toArray());
+```
