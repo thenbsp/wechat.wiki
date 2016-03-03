@@ -18,3 +18,25 @@ HTML
 ```php
 <img src="http://qr.liantu.com/api.php?&bg=ffffff&fg=000000&text=<?php echo $payurl; ?>" />
 ```
+
+### 响应订单
+
+```php
+use Thenbsp\Wechat\Payment\Unifiedorder;
+use Thenbsp\Wechat\Payment\Qrcode\ForeverCallback;
+
+$callback = new ForeverCallback();
+
+if( !$callback->containsKey('product_id') ) {
+    $callback->fail('Invalid Request');
+}
+
+$unifiedorder = new Unifiedorder('appid', 'mch_id', 'key');
+$unifiedorder->set('body',          '微信支付测试商品');
+$unifiedorder->set('total_fee',     1);
+$unifiedorder->set('openid',        'OPENID');
+$unifiedorder->set('out_trade_no',  date('YmdHis').mt_rand(10000, 99999));
+$unifiedorder->set('notify_url',    'http://example.com/your-notify.php');
+
+$callback->success($unifiedorder);
+```
