@@ -50,3 +50,24 @@ $listener
     ->addListener(Image::class, callable $callable)
     ->addListener(Voice::class, callable $callable);
 ```
+
+### 事件处理器
+
+```php
+use Thenbsp\Wechat\Event\EventHandler;
+
+$handler = new EventHandler();
+$handler->handle($listener);
+```
+
+### 指定 Request
+
+```php
+use Thenbsp\Wechat\Event\EventHandler;
+use Symfony\Component\HttpFoundation\Request;
+
+$request = Request::createFromGlobals();
+
+$handler = new EventHandler($request);
+$handler->handle($listener);
+```
