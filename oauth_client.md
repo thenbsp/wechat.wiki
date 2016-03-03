@@ -43,8 +43,7 @@ var_dump($userinfo->toArray());
 $client->setScope('snsapi_userinfo');
 ```
 
-### 指定回调链接
-
+### 指定 callback
 ```php
 $client->setRedirectUri('http://example.com/callback.php');
 ```
