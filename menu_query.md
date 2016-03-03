@@ -4,7 +4,12 @@
 use Thenbsp\Wechat\Menu\Query;
 
 $query = new Query($accessToken);
-$result = $query->doQuery();
 
-print_r($result ->toArray());
+try {
+    $response = $query->doQuery();
+} catch (\Exception $e) {
+    exit($e->getMessage());
+}
+
+print_r($response->toArray());
 ```
