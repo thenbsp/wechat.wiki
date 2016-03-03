@@ -8,6 +8,8 @@
 
 ### 网页授权
 
+> 微信网页授权需要在公众号后台设置回调域名。
+
 网页授权机制有两种 ``scope`` 类型： ``snsapi_base`` 和 ``snsapi_userinfo``，以 ``snsapi_base`` 发起的网页授权，不需要用户手动同意，但只能获取到 ``openid``，相反，以 ``snsapi_userinfo`` 发起的授权，需要用户后动同意，同意后可获取用户的 ``openid``, 昵称，头像，性别， 所在的等信息。
 
 ```php
@@ -20,20 +22,9 @@ if( !isset($_GET['code']) ) {
 }
 
 $accessToken = $client->getAccessToken($_GET['code']);
-```
+$userinfo    = $client->getUserinfo($accessToken);
 
-> 微信网页授权需要在公众号后台设置回调域名。
-
-### 获取用户信息
-
-注意，这里是用户授权后所获取的 ``AccessToken``，不是全局 ``AccessToken``。
-
-```php
-$userinfo = $client->getUserinfo($accessToken);
-
-// 微信昵称
-var_dump($userinfo['nickname']);
-// 全部信息
+var_dump($accessToken->toArray());
 var_dump($userinfo->toArray());
 ```
 
