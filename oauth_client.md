@@ -1,9 +1,3 @@
-### 网页授权
-
-> 微信网页授权需要在公众号后台设置回调域名。
-
-网页授权机制有两种 scope 类型： snsapi_base 和 snsapi_userinfo，以 snsapi_base 发起的网页授权，不需要用户手动同意，但只能获取到 Openid，相反，以 snsapi_userinfo 发起的授权，需要用户后动同意，同意后可获取用户的 Openid, 昵称，头像，性别， 所在的等信息，具体请看官方文档。
-
 ### 业务流程
 
 - 1、检测业务中的会话状态（检测登录），如果会话中已包含用户信息（已登录）则直接到步骤 5，否则步骤 2
@@ -12,12 +6,14 @@
 - 4、通过 code 换取 accessToken 和 openid，获取用户信息需要要 accessToken 和 openid，将用户信息存入会话，再到步骤 5
 - 5、跳转至最终业务页面
 
-### 完整流程
+### 网页授权
+
+网页授权机制有两种 scope 类型： snsapi_base 和 snsapi_userinfo，以 snsapi_base 发起的网页授权，不需要用户手动同意，但只能获取到 Openid，相反，以 snsapi_userinfo 发起的授权，需要用户后动同意，同意后可获取用户的 Openid, 昵称，头像，性别， 所在的等信息。
 
 ```php
 use Thenbsp\Wechat\OAuth\Client;
 
-$client = new Client(APPID, APPSECRET);
+$client = new Client('appid', 'appsecret');
 
 if( isset($_SESSION['access_token']) ) {
     if( !isset($_GET['code']) ) {
@@ -27,4 +23,6 @@ if( isset($_SESSION['access_token']) ) {
     }
 }
 ```
+
+> 微信网页授权需要在公众号后台设置回调域名。
 
