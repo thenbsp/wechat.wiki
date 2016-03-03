@@ -1,9 +1,5 @@
 ### 创建菜单
 
-```php
-new Button("菜单名称", "菜单类型", "key/url/media_id");
-```
-
 菜单的值因菜单类型不同而不同，具体分为 key/url/media_id，菜单类型包括：
 
 - view
@@ -16,8 +12,6 @@ new Button("菜单名称", "菜单类型", "key/url/media_id");
 - location_select
 - media_id
 - view_limited
-
-> 一级菜单不能超过 3 个，子菜单不能超过 5 个。
 
 ```php
 use Thenbsp\Wechat\Menu\Button;
@@ -54,3 +48,5 @@ try {
 
 var_dump('菜单已创建成功');
 ```
+
+> 一级菜单不能超过 3 个，子菜单不能超过 5 个。
