@@ -31,7 +31,7 @@ $accessToken = $client->getAccessToken($_GET['code']);
 ```php
 $userinfo = $client->getUserinfo($accessToken);
 
-// 昵称
+// 微信昵称
 var_dump($userinfo['nickname']);
 // 全部信息
 var_dump($userinfo->toArray());
