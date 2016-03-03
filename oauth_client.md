@@ -29,7 +29,7 @@ var_dump($accessToken->toArray());
 ### 获取用户信息
 
 ```php
-$userinfo = $client->getUserinfo($accessToken);
+$userinfo = $accessToken->getUser();
 
 var_dump($userinfo->toArray());
 ```
