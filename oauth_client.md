@@ -35,6 +35,18 @@ var_dump($userinfo['nickname']);
 var_dump($userinfo->toArray());
 ```
 
+### 指定 scope
+
+```php
+$client->setScope('snsapi_userinfo');
+```
+
+### 指定回调链接
+
+```php
+$client->setRedirectUri('http://example.com/callback.php');
+```
+
 ### 过滤微信昵称中的表情（不过滤 HTML 符号）
 
 ```php
