@@ -14,8 +14,6 @@
 use Thenbsp\Wechat\OAuth\Client;
 
 $client = new Client('appid', 'appsecret');
-$client->setScope('snsapi_userinfo');
-$client->setRedirectUri('http://example.com/callback.php');
 
 if( !isset($_GET['code']) ) {
     header('Location: '.$client->getAuthorizeUrl());
