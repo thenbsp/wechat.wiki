@@ -8,7 +8,7 @@
 
 ### 网页授权
 
-网页授权机制有两种 scope 类型： snsapi_base 和 snsapi_userinfo，以 snsapi_base 发起的网页授权，不需要用户手动同意，但只能获取到 Openid，相反，以 snsapi_userinfo 发起的授权，需要用户后动同意，同意后可获取用户的 Openid, 昵称，头像，性别， 所在的等信息。
+网页授权机制有两种 ``scope`` 类型： ``snsapi_base`` 和 ``snsapi_userinfo``，以 ``snsapi_base`` 发起的网页授权，不需要用户手动同意，但只能获取到 ``openid``，相反，以 ``snsapi_userinfo`` 发起的授权，需要用户后动同意，同意后可获取用户的 ``openid``, 昵称，头像，性别， 所在的等信息。
 
 ```php
 use Thenbsp\Wechat\OAuth\Client;
