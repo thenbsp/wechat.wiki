@@ -25,8 +25,6 @@ $handler = new EventHandler();
 $handler->handle($listener);
 ```
 
-被动回复消息，可回复多种消息类型，具体请查看 [消息实体](https://github.com/thenbsp/wechat/wiki/message_entity)。
-
 ### 举个栗子
 
 当用户关注时，给用户回复一句 "Hi man!"：
