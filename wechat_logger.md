@@ -1,6 +1,6 @@
 ### 日志
 
-SDK 使用 ``monolog/monolog`` 日志组件，详情请查看 [管方文档](https://github.com/Seldaek/monolog)。
+SDK 使用 ``monolog/monolog`` 日志组件，详情请查看 [官方文档](https://github.com/Seldaek/monolog)。
 
 ```php
 use Monolog\Logger;
