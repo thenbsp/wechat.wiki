@@ -7,13 +7,13 @@
 ```php
 use Thenbsp\Wechat\Payment\Qrcode\Forever;
 
-// 产品（或订单）ID
+// 定义产品（或订单）唯一标识
 $productId = date('YmdHis').mt_rand(10000, 99999);
 
 // 获取支付链接
 $qrcode = new Forever('appid', 'mch_id', 'key');
 
-// 为 $productId 生成二维码，当用户扫码时，会根据这个 $productId 去响应订单。
+// 为 $productId 生成二维码
 $payurl = $qrcode->getPayurl($productId);
 ```
 
@@ -37,6 +37,10 @@ if( !$callback->containsKey('product_id') ) {
     $callback->fail('Invalid Request');
 }
 
+// $callback['product_id'] 就是生成二维码时的订单ID
+// 现在只需要根据这个 ID 把订单信息查出来，去下单
+
+// 去下单
 $unifiedorder = new Unifiedorder('appid', 'mch_id', 'key');
 $unifiedorder->set('body',          '微信支付测试商品');
 $unifiedorder->set('total_fee',     1);
@@ -44,6 +48,7 @@ $unifiedorder->set('openid',        'OPENID');
 $unifiedorder->set('out_trade_no',  date('YmdHis').mt_rand(10000, 99999));
 $unifiedorder->set('notify_url',    'http://example.com/your-notify.php');
 
+// 返回这个订单
 $callback->success($unifiedorder);
 ```
 
