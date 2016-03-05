@@ -19,11 +19,12 @@ try {
 }
 
 // 参数生成器帮你生成后参数
-$generator = new ConfigGenerator($accessToken);
-$config    = $generator->getConfig();
+$config = new ConfigGenerator($accessToken);
 ```
 
 Javascript
+
+[__toString()](http://php.net/manual/zh/language.oop5.magic.php#object.tostring) 方法让你有能力直接输出 ``$config`` 对象：
 
 ```javascript
 <script>
