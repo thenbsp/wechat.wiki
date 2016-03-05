@@ -27,6 +27,8 @@ HTML
 
 ### 响应订单
 
+现在，当用户扫码时，Request 对象中将包含 订单的唯一标识，即 product_id。
+
 ```php
 use Thenbsp\Wechat\Payment\Unifiedorder;
 use Thenbsp\Wechat\Payment\Qrcode\ForeverCallback;
