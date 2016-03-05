@@ -40,3 +40,18 @@ $unifiedorder->set('notify_url',    'http://example.com/your-notify.php');
 
 $callback->success($unifiedorder);
 ```
+
+### 调试 Request
+```php
+use Symfony\Component\HttpFoundation\Request;
+use Thenbsp\Wechat\Payment\Qrcode\ForeverCallback;
+
+// 创建 Request 对象
+$request = Request::createFromGlobals();
+
+// 输出到日志
+$logger->debug($request->getContent());
+
+// 指定 Request
+$callback = new ForeverCallback($request);
+```
