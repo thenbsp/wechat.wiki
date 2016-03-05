@@ -1,5 +1,7 @@
 ### 共享收货地址组件
 
+共享用户收货地址需要用户 ``AccessToken``，因此需要先通过网页授权获取 用户 ``AccessToken``。
+
 ```php
 use Thenbsp\Wechat\OAuth\Client;
 use Thenbsp\Wechat\Payment\Address\ConfigGenerator;
@@ -10,9 +12,15 @@ if( !isset($_GET['code']) ) {
     header('Location: '.$client->getAuthorizeUrl());
 }
 
-$accessToken = $client->getAccessToken($_GET['code']);
+try {
+    $accessToken = $client->getAccessToken($_GET['code']);
+} catch (\Exception $e) {
+    exit($e->getMessage());
+}
 
-$config = new ConfigGenerator($accessToken);
+// 参数生成器帮你生成后参数
+$generator = new ConfigGenerator($accessToken);
+$config    = $generator->getConfig();
 ```
 
 Javascript
