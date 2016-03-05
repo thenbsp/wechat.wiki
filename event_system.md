@@ -19,9 +19,9 @@ Thenbsp\Wechat\Event\Event\UserLocation|事件推送|上报地理位置事件
 Thenbsp\Wechat\Event\Event\MenuClick|事件推送|自定义菜单点击拉取消息事件
 Thenbsp\Wechat\Event\Event\MenuView|事件推送|自定义菜单跳转链接事件
 
-### 注册事件
+### 事件监听
 
-要注册一个事件，只需指定事件的命名空间即可：
+要监听一个事件，只需注册事件的命名空间即可：
 
 ```php
 use Thenbsp\Wechat\Event\EventListener;
