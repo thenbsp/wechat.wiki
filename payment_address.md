@@ -18,13 +18,13 @@ try {
     exit($e->getMessage());
 }
 
-// 参数生成器帮你生成后参数
+// 参数生成器帮你生成参数
 $config = new ConfigGenerator($accessToken);
 ```
 
 Javascript
 
-[__toString()](http://php.net/manual/zh/language.oop5.magic.php#object.tostring) 方法让你有能力直接输出 ``$config`` 对象：
+``ConfigGenerator`` 中使用了 [__toString()](http://php.net/manual/zh/language.oop5.magic.php#object.tostring) 方法让你有能力直接输出 ``$config`` 对象，也可以通过调用 ``ConfigGenerator::getConfig()`` 来实现：
 
 ```javascript
 <script>
