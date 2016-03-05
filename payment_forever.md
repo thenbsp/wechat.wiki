@@ -8,6 +8,8 @@ $productId = date('YmdHis').mt_rand(10000, 99999);
 
 // 获取支付链接
 $qrcode = new Forever('appid', 'mch_id', 'key');
+
+// 为 $productId 生成二维码，当用户扫码时，会根据这个 $productId 去响应订单。
 $payurl = $qrcode->getPayurl($productId);
 ```
 
