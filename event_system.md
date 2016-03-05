@@ -13,8 +13,8 @@ Thenbsp\Wechat\Event\Event\Location|消息事件|地理位置消息事件
 Thenbsp\Wechat\Event\Event\Link|消息事件|链接消息事件
 Thenbsp\Wechat\Event\Event\Subscribe|事件推送|关注事件
 Thenbsp\Wechat\Event\Event\Unsubscribe|事件推送|取消关注事件
-Thenbsp\Wechat\Event\Event\ScanSubscribe|事件推送|扫模二唯码关注事件
-Thenbsp\Wechat\Event\Event\ScanSubscribed|事件推送|扫模二唯码已关注，直接进入会话事件
+Thenbsp\Wechat\Event\Event\ScanSubscribe|事件推送|扫描二维码关注事件
+Thenbsp\Wechat\Event\Event\ScanSubscribed|事件推送|扫描二维码时已关注，直接进入会话事件
 Thenbsp\Wechat\Event\Event\UserLocation|事件推送|上报地理位置事件
 Thenbsp\Wechat\Event\Event\MenuClick|事件推送|自定义菜单点击拉取消息事件
 Thenbsp\Wechat\Event\Event\MenuView|事件推送|自定义菜单跳转链接事件
