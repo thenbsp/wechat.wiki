@@ -35,3 +35,13 @@ if( $notify->containsKey('out_trade_no') ) {
 // 返回成功标识
 $notify->success('OK');
 ```
+
+### 调试 Request
+
+```php
+use Symfony\Component\HttpFoundation\Request;
+
+// 创建 Request 对象
+$request = Request::createFromGlobals();
+
+```
