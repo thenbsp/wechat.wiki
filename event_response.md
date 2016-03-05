@@ -1,5 +1,6 @@
 ### 被动回复消息
 
+被动回复消息，是指当用户和公众号发生交互（消息事件和事件推送）时，公众号可以被动返回给用户消息，可返回的消息类型请参考[消息实体](https://github.com/thenbsp/wechat/wiki/message_entity)，要返回消息，可以在用户事件(Event)发生时，设置响应(REsponse)即可：
 ```php
 
 use Thenbsp\Wechat\Event\Event;
