@@ -60,14 +60,19 @@ $handler = new EventHandler();
 $handler->handle($listener);
 ```
 
-### 指定 Request
+### 调试 Request
 
 ```php
 use Thenbsp\Wechat\Event\EventHandler;
 use Symfony\Component\HttpFoundation\Request;
 
+// 创建 Request 对象
 $request = Request::createFromGlobals();
 
+// 输出到日志
+$logger->debug($request->getContent());
+
+// 指定 Request
 $handler = new EventHandler($request);
 $handler->handle($listener);
 ```
