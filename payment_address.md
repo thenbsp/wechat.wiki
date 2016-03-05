@@ -22,9 +22,21 @@ try {
 $config = new ConfigGenerator($accessToken);
 ```
 
+``ConfigGenerator::getConfig()`` 方法默认返回 ``JSON`` 字符串：
+
+```php
+$json = $config->getConfig();
+```
+
+可以使用第一个参数让其返回 ``Array``：
+
+```php
+$array = $config->getConfig(true);
+```
+
 Javascript
 
-``ConfigGenerator`` 中使用了 [__toString()](http://php.net/manual/zh/language.oop5.magic.php#object.tostring) 方法让你有能力直接输出 ``$config`` 对象，也可以通过调用 ``ConfigGenerator::getConfig()`` 来实现：
+``ConfigGenerator`` 中使用了 [__toString()](http://php.net/manual/zh/language.oop5.magic.php#object.tostring) 方法让你有能力直接输出 ``$config`` 对象：
 
 ```javascript
 <script>
