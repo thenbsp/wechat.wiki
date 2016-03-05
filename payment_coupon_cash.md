@@ -1,9 +1,13 @@
 ### 现金红包
 
 ```php
+use Thenbsp\Wechat\Payment\Coupon\Cash;
+
 $cash = new Cash('appid', 'mch_id', 'key');
+
 // 现金红包必需设置证书
 $cahs->setSSLCert();
+
 // 设置红包信息
 $cash->set('send_name',     '红包发送者名称');
 $cash->set('act_name',      '活动名称');
@@ -20,5 +24,6 @@ try {
     exit($e->getMessage());
 }
 
+// 发放结果
 print_r($response->toArray());
 ```
