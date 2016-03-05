@@ -65,4 +65,10 @@ $logger->debug($request->getContent());
 
 // 指定 Request
 $callback = new ForeverCallback($request);
+
+if( !$callback->containsKey('product_id') ) {
+    $callback->fail('Invalid Request');
+}
+
+// ...
 ```
