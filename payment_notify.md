@@ -44,4 +44,11 @@ use Symfony\Component\HttpFoundation\Request;
 // 创建 Request 对象
 $request = Request::createFromGlobals();
 
+// 输出到日志
+$logger->debug($request->getContent());
+
+// 指定 Request
+$notify = new Notify($request);
+
+// ...
 ```
