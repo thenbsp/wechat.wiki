@@ -39,6 +39,7 @@ $notify->success('OK');
 ### 调试 Request
 
 ```php
+use Thenbsp\Wechat\Payment\Notify;
 use Symfony\Component\HttpFoundation\Request;
 
 // 创建 Request 对象
