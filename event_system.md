@@ -21,7 +21,7 @@ Thenbsp\Wechat\Event\Event\MenuView|事件推送|自定义菜单跳转链接事�
 
 ### 事件监听
 
-要监听一个事件，只需注册事件的命名空间即可，第二个参数接收一个 [callable](http://php.net/manual/zh/language.types.callable.php) 或 [closure](http://php.net/manual/zh/functions.anonymous.php)：
+要监听一个事件，只需注册事件的命名空间即可，第二个参数接收一个 [callable](http://php.net/manual/zh/language.types.callable.php) 或 [closure](http://php.net/manual/zh/functions.anonymous.php) 类型：
 
 ```php
 use Thenbsp\Wechat\Event\EventListener;
