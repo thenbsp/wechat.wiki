@@ -6,7 +6,7 @@ use Thenbsp\Wechat\Payment\Coupon\Cash;
 $cash = new Cash('appid', 'mch_id', 'key');
 
 // 现金红包必需设置证书
-$cahs->setSSLCert();
+$cahs->setSSLCert('your ssl cert file', 'your ssl key file');
 
 // 设置红包信息
 $cash->set('send_name',     '红包发送者名称');
