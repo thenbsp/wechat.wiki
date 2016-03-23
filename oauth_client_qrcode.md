@@ -7,7 +7,7 @@
 ```php
 use Thenbsp\Wechat\OAuth\Qrcode;
 
-$client = new Qrcode('appid_from_open_weixin_qq_com', 'appsecret_from_open_weixin_qq_com');
+$client = new Qrcode('开放平台的 appid', '开放平台的 appsecret');
 
 if( !isset($_GET['code']) ) {
     header('Location: '.$client->getAuthorizeUrl());
