@@ -8,7 +8,12 @@
     - [生成短链接](https://github.com/thenbsp/wechat/wiki/wechat_short_url)
 - 网页授权
     - [网页授权获取用户信息](https://github.com/thenbsp/wechat/wiki/oauth_client)
+    - [扫码登录](https://github.com/thenbsp/wechat/wiki/oauth_client_qrcode)
     - [用户 AccessToken](https://github.com/thenbsp/wechat/wiki/oauth_access_token)
+- 用户管理
+    - [管理用户](https://github.com/thenbsp/wechat/wiki/user)
+    - [用户分组](https://github.com/thenbsp/wechat/wiki/user_group)
+    - [用户备注](https://github.com/thenbsp/wechat/wiki/user_remark)
 - 自定义菜单
     - [创建菜单](https://github.com/thenbsp/wechat/wiki/menu_create)
     - [查询菜单](https://github.com/thenbsp/wechat/wiki/menu_query)
