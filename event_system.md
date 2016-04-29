@@ -1,13 +1,12 @@
 ### 事件列表
 
-微信中有很多种事件，比如收接文字事件，关注事件，扫码关注事件等，每一种事件都可以被监听，SDK 中默认包含以下 14 种事件（当然，也可以扩展自定义事件）：
+微信中有很多种事件，比如收接文字事件，关注事件，扫码关注事件等，每一种事件都可以被监听，SDK 中默认包含以下 13 种事件（当然，也可以扩展自定义事件）：
 
 事件|类型|说明
 :---|:---|:---
 Thenbsp\Wechat\Event\Event\Text|消息事件|文本消息事件
 Thenbsp\Wechat\Event\Event\Image|消息事件|图片消息事件
 Thenbsp\Wechat\Event\Event\Voice|消息事件|语音消息事件
-Thenbsp\Wechat\Event\Event\Video|消息事件|视频消息事件
 Thenbsp\Wechat\Event\Event\ShortVideo|消息事件|小视频消息事件
 Thenbsp\Wechat\Event\Event\Location|消息事件|地理位置消息事件
 Thenbsp\Wechat\Event\Event\Link|消息事件|链接消息事件
