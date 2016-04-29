@@ -59,19 +59,20 @@ $handler = new EventHandler();
 $handler->handle($listener);
 ```
 
+### 指定 Request 对象
+
+```php
+use Symfony\Component\HttpFoundation\Request;
+// 指定 Request 对象
+$handler->setRequest(Request::createFromGlobals());
+```
 ### 调试 Request
 
 ```php
-use Thenbsp\Wechat\Event\EventHandler;
-use Symfony\Component\HttpFoundation\Request;
+// 获取事件中的 Request 对象
+$request = $handler->getRequest();
+$content = $request->getContent();
 
-// 创建 Request 对象
-$request = Request::createFromGlobals();
-
-// 输出到日志
-$logger->debug($request->getContent());
-
-// 指定 Request
-$handler = new EventHandler($request);
-$handler->handle($listener);
+// 将 Request 同容输出到日志
+$logger->debug($content );
 ```
