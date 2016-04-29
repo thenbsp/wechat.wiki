@@ -41,10 +41,6 @@ Javascript
 ```javascript
 <script>
 var getAddress = function() {
-    if( typeof WeixinJSBridge === 'undefined' ) {
-        alert('请在微信在打开页面！');
-        return false;
-    }
     WeixinJSBridge.invoke('editAddress', <?php echo $config; ?>, function(res) {
         switch(res.err_msg) {
             case 'edit_address:ok':
@@ -52,6 +48,7 @@ var getAddress = function() {
                 document.getElementById('mobile').innerHTML = res.telNumber;
                 document.getElementById('provice').innerHTML = res.proviceFirstStageName;
                 document.getElementById('city').innerHTML = res.addressCitySecondStageName;
+                document.getElementById('area').innerHTML = res.addressCountiesThirdStageName;
                 document.getElementById('address').innerHTML = res.addressDetailInfo;
                 document.getElementById('postalCode').innerHTML = res.addressPostalCode;
                 document.getElementById('nationalCode').innerHTML = res.nationalCode;
@@ -81,6 +78,7 @@ HTML
 <li><strong>手机：</strong><span id="mobile"></span></li>
 <li><strong>省份：</strong><span id="provice"></span></li>
 <li><strong>城市：</strong><span id="city"></span></li>
+<li><strong>区域：</strong><span id="area"></span></li>
 <li><strong>详细地址：</strong><span id="address"></span></li>
 <li><strong>邮政编码：</strong><span id="postalCode"></span></li>
 <li><strong>收货地址国家码：</strong><span id="nationalCode"></span></li>
