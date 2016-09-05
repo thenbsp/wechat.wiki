@@ -2,6 +2,7 @@
 
 ```php
 use Thenbsp\Wechat\Payment\Unifiedorder;
+use Thenbsp\Wechat\Payment\Qrcode\Temporary;
 
 $unifiedorder = new Unifiedorder('appid', 'mch_id', 'key');
 $unifiedorder->set('body',          '微信支付测试商品');
