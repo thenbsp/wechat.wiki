@@ -9,7 +9,7 @@ $jsapi = new Jsapi($accessToken);
 ### 缓存 Jsapi 票据
 
 ```php
-$jsapi->setCache($cacheDirver);
+$jsapi->setCache($cacheDriver);
 ```
 
 ### 注入接口权限
