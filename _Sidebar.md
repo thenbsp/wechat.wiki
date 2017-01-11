@@ -29,6 +29,6 @@
 - 消息管理
     - [消息实体](https://github.com/thenbsp/wechat/wiki/message_entity)
     - [模板消息](https://github.com/thenbsp/wechat/wiki/message_template)
-- 事件系统
+- 事件
     - [事件监听](https://github.com/thenbsp/wechat/wiki/event_system)
     - [被动回复消息](https://github.com/thenbsp/wechat/wiki/event_response)
