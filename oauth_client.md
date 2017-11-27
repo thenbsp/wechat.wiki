@@ -43,11 +43,3 @@ $client->setScope('snsapi_userinfo');
 ```php
 $client->setRedirectUri('http://example.com/callback.php');
 ```
-
-### 过滤微信昵称中的表情（不过滤 HTML 符号）
-
-```php
-use Thenbsp\Wechat\Bridge\Util;
-
-var_dump(Util::filterNickname($userinfo['nickname']));
-```
