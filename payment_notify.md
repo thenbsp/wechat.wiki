@@ -24,7 +24,7 @@ use Thenbsp\Wechat\Payment\Notify;
 
 $notify = new Notify();
 
-if( $notify->containsKey('out_trade_no') ) {
+if( !$notify->containsKey('out_trade_no') ) {
     // 失败时必需返回，否则微信服务器将重复提交通知
     $notify->fail('Invalid Request');
 }
